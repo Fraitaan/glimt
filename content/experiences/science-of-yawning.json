@@ -1,0 +1,82 @@
+{
+  "origin": "generated",
+  "id": "science-of-yawning",
+  "title": "Why Do We Yawn? The Science Behind the Reflex",
+  "category": "science",
+  "language": "en",
+  "summary": "Yawning is a universal vertebrate reflex. While popular culture blames oxygen levels, science explores brain cooling, muscle stretching, and social signaling.",
+  "evidence": "debated",
+  "evidenceNote": "Approximately twenty psychological and physiological reasons have been proposed by scholars, but there is little agreement on the primacy of any one cause.",
+  "scenes": [
+    {
+      "role": "hook",
+      "text": "Just reading about a yawn can make you do it right now.",
+      "duration": 4,
+      "template": "kinetic"
+    },
+    {
+      "role": "context",
+      "text": "The study of yawning is called chasmology, a reflex found in almost all vertebrate animals like mammals, birds, and fish.",
+      "duration": 6,
+      "template": "illustration",
+      "visual": "brain"
+    },
+    {
+      "role": "explanation",
+      "text": "During a yawn, muscles in the airway fully stretch, dilating the lungs and throat to three or four times their original size.",
+      "duration": 6,
+      "template": "breakdown",
+      "items": [
+        {
+          "title": "Muscle Stretch",
+          "detail": "Chewing and swallowing muscles are fully repositioned."
+        },
+        {
+          "title": "Airway Dilation",
+          "detail": "Expands to three or four times its original size."
+        }
+      ]
+    },
+    {
+      "role": "insight",
+      "text": "One popular theory suggests breathing more oxygen stops yawns, but experiments show changing oxygen and carbon dioxide levels doesn't change yawn frequency.",
+      "duration": 7,
+      "template": "comparison",
+      "left": {
+        "label": "Popular belief",
+        "text": "Yawning is caused by low oxygen in the blood."
+      },
+      "right": {
+        "label": "Study finding",
+        "text": "Changing air gases does not decrease yawning frequency."
+      }
+    },
+    {
+      "role": "fact",
+      "text": "Other hypotheses propose that yawning helps keep the brain cool or acts as a herd instinct to synchronize group alertness and sleep patterns.",
+      "duration": 6,
+      "template": "reveal",
+      "reveal": "Brain temperature control and social synchronization."
+    },
+    {
+      "role": "takeaway",
+      "text": "Though scholars have proposed about twenty reasons for yawning, no single cause has universal agreement.",
+      "duration": 5,
+      "template": "kinetic"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Yawn",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Yawn",
+      "year": 2024
+    }
+  ],
+  "tags": [
+    "yawn",
+    "science",
+    "biology",
+    "reflex"
+  ]
+}
