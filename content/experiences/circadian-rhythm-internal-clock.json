@@ -1,0 +1,72 @@
+{
+  "origin": "generated",
+  "id": "circadian-rhythm-internal-clock",
+  "title": "The 24-Hour Secret Inside Every Living Cell",
+  "category": "health",
+  "language": "en",
+  "summary": "Discover how circadian rhythms—natural roughly 24-hour biological oscillations—operate across animals, plants, and even bacteria.",
+  "evidence": "established",
+  "evidenceNote": "",
+  "scenes": [
+    {
+      "role": "hook",
+      "text": "What tells your body when to sleep, wake, and thrive?",
+      "duration": 4,
+      "template": "kinetic"
+    },
+    {
+      "role": "context",
+      "text": "A circadian rhythm is a natural oscillation that repeats roughly every 24 hours inside living organisms.",
+      "duration": 5,
+      "template": "illustration",
+      "visual": "clock"
+    },
+    {
+      "role": "explanation",
+      "text": "These endogenous rhythms are adjusted to local environments by external cues called zeitgebers, like light and temperature.",
+      "duration": 6,
+      "template": "illustration",
+      "visual": "sun"
+    },
+    {
+      "role": "example",
+      "text": "Even plants show this: the tamarind tree's leaves open at sunrise and close at evening.",
+      "duration": 5,
+      "template": "illustration",
+      "visual": "calendar"
+    },
+    {
+      "role": "insight",
+      "text": "Far from just complex animals, even cyanobacteria use proteins like KaiA, KaiB, and KaiC to form a molecular clockwork.",
+      "duration": 6,
+      "template": "illustration",
+      "visual": "chip"
+    },
+    {
+      "role": "takeaway",
+      "text": "Biological clocks help organisms predict daily cycles and maximize their survival fitness.",
+      "duration": 5,
+      "template": "kinetic"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Circadian rhythm",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Circadian_rhythm",
+      "year": 2024
+    },
+    {
+      "title": "Bacterial circadian rhythm",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bacterial_circadian_rhythm",
+      "year": 2024
+    }
+  ],
+  "tags": [
+    "biology",
+    "health",
+    "science",
+    "rhythm"
+  ]
+}
