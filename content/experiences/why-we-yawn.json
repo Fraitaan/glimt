@@ -1,0 +1,109 @@
+{
+  "origin": "generated",
+  "id": "why-we-yawn",
+  "title": "Why Do We Yawn?",
+  "category": "health",
+  "language": "en",
+  "summary": "Almost all vertebrates yawn, but scientists are still uncovering why. Theories range from cooling down the brain to social signaling and alertness.",
+  "evidence": "debated",
+  "evidenceNote": "Scholars have proposed around twenty physiological and psychological reasons for yawning, including brain cooling and social alertness, but there is no scientific consensus on a single primary cause.",
+  "scenes": [
+    {
+      "role": "hook",
+      "text": "Seeing someone yawn can instantly trigger one in you. But why do we—and almost all vertebrate animals—do it in the first place?",
+      "duration": 9,
+      "emphasis": [
+        "almost all vertebrate animals"
+      ],
+      "template": "kinetic"
+    },
+    {
+      "role": "explanation",
+      "text": "During a yawn, muscles around your throat stretch and dilate the airway up to four times its size, while contractions in your middle ear create an internal rumbling sound.",
+      "duration": 11,
+      "emphasis": [
+        "dilate the airway up to four times"
+      ],
+      "template": "illustration",
+      "visual": "brain"
+    },
+    {
+      "role": "fact",
+      "text": "Many believe yawning is all about boosting oxygen, but the evidence doesn't support it.",
+      "duration": 7,
+      "emphasis": [
+        "oxygen"
+      ],
+      "template": "comparison",
+      "left": {
+        "label": "Oxygen Myth",
+        "text": "Extra oxygen does not reduce yawning frequency."
+      },
+      "right": {
+        "label": "Real Effect",
+        "text": "Yawning may actually reduce oxygen intake compared to normal breathing."
+      }
+    },
+    {
+      "role": "insight",
+      "text": "Instead, scientists have proposed over a dozen alternative explanations for why vertebrates yawn.",
+      "duration": 7,
+      "emphasis": [
+        "alternative explanations"
+      ],
+      "template": "breakdown",
+      "items": [
+        {
+          "title": "Thermoregulation",
+          "detail": "Cooling the brain to keep it within an optimal temperature range."
+        },
+        {
+          "title": "Group Alertness",
+          "detail": "Signaling danger readiness or synchronizing sleep across a group."
+        },
+        {
+          "title": "Muscle Maintenance",
+          "detail": "Stretching throat muscles to keep the airway wide for vocalization."
+        }
+      ]
+    },
+    {
+      "role": "example",
+      "text": "Why do cool packs placed on the forehead make people less likely to catch a contagious yawn?",
+      "duration": 7,
+      "emphasis": [
+        "less likely to catch a contagious yawn"
+      ],
+      "template": "question",
+      "answer": "Mammalian brains work best in narrow temperatures; cooling the head reduces the physiological trigger to yawn."
+    },
+    {
+      "role": "takeaway",
+      "text": "Far from a simple sign of boredom, yawning is an ancient, complex reflex that helps regulate both our bodies and our social groups.",
+      "duration": 9,
+      "emphasis": [
+        "ancient, complex reflex"
+      ],
+      "template": "kinetic"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Yawn",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Yawn"
+    },
+    {
+      "title": "Yawning and thermoregulation",
+      "publisher": "Physiology & behavior (Gallup AC et al.)",
+      "url": "https://doi.org/10.1016/j.physbeh.2008.05.003",
+      "year": 2008
+    }
+  ],
+  "tags": [
+    "yawning",
+    "reflex",
+    "biology",
+    "brain"
+  ]
+}
