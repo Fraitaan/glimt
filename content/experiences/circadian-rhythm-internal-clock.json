@@ -1,0 +1,121 @@
+{
+  "origin": "generated",
+  "id": "circadian-rhythm-internal-clock",
+  "title": "Your Body's Built-In 24-Hour Clock",
+  "category": "health",
+  "language": "en",
+  "summary": "Circadian rhythms are internal 24-hour cycles that coordinate biological processes across life, synchronizing our bodies to external cues like light.",
+  "evidence": "established",
+  "evidenceNote": "The molecular and physiological mechanisms of circadian clocks are well established across kingdoms, though specific causal pathways linking clock disruption to mood disorders remain an active area of study.",
+  "scenes": [
+    {
+      "role": "hook",
+      "text": "If you spent weeks sealed in pitch darkness, would your body still know when to wake up?",
+      "duration": 5,
+      "emphasis": [
+        "pitch darkness",
+        "when to wake up"
+      ],
+      "template": "kinetic"
+    },
+    {
+      "role": "context",
+      "text": "In 1729, a French scientist discovered that plant leaves kept opening and closing daily in total darkness, proving that living things run on an internal rhythm, not just sunlight.",
+      "duration": 7,
+      "emphasis": [
+        "total darkness",
+        "internal rhythm"
+      ],
+      "template": "timeline",
+      "events": [
+        {
+          "when": "1729",
+          "what": "Mimosa leaves open and close in constant darkness"
+        },
+        {
+          "when": "1959",
+          "what": "The term 'circadian' is coined from Latin circa dies"
+        }
+      ]
+    },
+    {
+      "role": "explanation",
+      "text": "A circadian rhythm is an endogenous cycle repeating roughly every 24 hours, coordinating biological functions to optimize fitness across animals, plants, fungi, and bacteria.",
+      "duration": 6,
+      "emphasis": [
+        "endogenous cycle",
+        "roughly every 24 hours"
+      ],
+      "template": "illustration",
+      "visual": "clock"
+    },
+    {
+      "role": "example",
+      "text": "Our internal clocks are reset each day by external environmental cues known as zeitgebers, with light acting as the most prominent time giver.",
+      "duration": 6,
+      "emphasis": [
+        "zeitgebers",
+        "light"
+      ],
+      "template": "comparison",
+      "left": {
+        "label": "Internal Clock",
+        "text": "Endogenous 24-hour molecular rhythm"
+      },
+      "right": {
+        "label": "Zeitgeber",
+        "text": "External cue like daylight that resets the cycle"
+      }
+    },
+    {
+      "role": "insight",
+      "text": "When shift work, jet lag, or nighttime light disrupts this master clock, it destabilizes bodily systems and strongly correlates with mood and psychiatric disorders.",
+      "duration": 7,
+      "emphasis": [
+        "nighttime light",
+        "mood and psychiatric disorders"
+      ],
+      "template": "breakdown",
+      "items": [
+        {
+          "title": "Disruptors",
+          "detail": "Night shifts, jet lag, artificial light at night"
+        },
+        {
+          "title": "Impact",
+          "detail": "Alters sleep timing, cortisol secretion, and mood regulation"
+        }
+      ]
+    },
+    {
+      "role": "takeaway",
+      "text": "Your circadian rhythm is an ancient, built-in clock that aligns your biology with the solar day.",
+      "duration": 5,
+      "emphasis": [
+        "built-in clock",
+        "solar day"
+      ],
+      "template": "kinetic"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Circadian rhythm",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Circadian_rhythm",
+      "year": 2023
+    },
+    {
+      "title": "Circadian rhythm disruption and mental health",
+      "publisher": "Translational psychiatry (Walker WH et al.)",
+      "url": "https://doi.org/10.1038/s41398-020-0694-0",
+      "year": 2020
+    }
+  ],
+  "tags": [
+    "circadian",
+    "sleep",
+    "biology",
+    "health"
+  ]
+}
