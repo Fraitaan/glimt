@@ -1,0 +1,95 @@
+{
+  "origin": "generated",
+  "id": "active-noise-cancellation-science",
+  "title": "How Active Noise Cancellation Actually Works",
+  "category": "science",
+  "language": "en",
+  "summary": "Active noise cancellation uses physics and inverse sound waves to eliminate unwanted background noise before it reaches your ears.",
+  "evidence": "established",
+  "scenes": [
+    {
+      "role": "hook",
+      "text": "How do headphones magically silence the roaring engines of an airplane?",
+      "duration": 5,
+      "template": "kinetic"
+    },
+    {
+      "role": "explanation",
+      "text": "Sound travels as pressure waves of alternating compression and rarefaction.",
+      "duration": 5,
+      "template": "kinetic"
+    },
+    {
+      "role": "insight",
+      "text": "Headphones emit an exact opposite wave with an inverted phase to cause destructive interference.",
+      "duration": 6,
+      "template": "breakdown",
+      "items": [
+        {
+          "title": "Microphone",
+          "detail": "Captures the ambient background noise."
+        },
+        {
+          "title": "Inverted Phase",
+          "detail": "Creates an antiphase sound wave."
+        }
+      ]
+    },
+    {
+      "role": "example",
+      "text": "This technology is most effective against constant, low-frequency sounds like engine rumble.",
+      "duration": 6,
+      "template": "comparison",
+      "left": {
+        "label": "Easy to cancel",
+        "text": "Aircraft engines and train rumble"
+      },
+      "right": {
+        "label": "Harder to cancel",
+        "text": "Sudden speech and alarms"
+      }
+    },
+    {
+      "role": "fact",
+      "text": "The first patent for a noise control system was granted to Paul Lueg in 1936.",
+      "duration": 5,
+      "template": "timeline",
+      "events": [
+        {
+          "when": "1936",
+          "what": "First noise control patent granted to Paul Lueg."
+        },
+        {
+          "when": "1950s",
+          "what": "Development for helicopter and airplane cockpits."
+        }
+      ]
+    },
+    {
+      "role": "takeaway",
+      "text": "By adding a second sound wave specifically designed to cancel the first, noise cancellation creates quiet through collision.",
+      "duration": 6,
+      "template": "kinetic"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Active noise control",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Active_noise_control",
+      "year": 2023
+    },
+    {
+      "title": "Noise-cancelling headphones",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Noise-cancelling_headphones",
+      "year": 2023
+    }
+  ],
+  "tags": [
+    "physics",
+    "sound",
+    "technology",
+    "headphones"
+  ]
+}
