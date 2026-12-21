@@ -1,0 +1,91 @@
+{
+  "origin": "generated",
+  "id": "the-science-of-yawning",
+  "title": "Why Do We Yawn? The Science Behind the Reflex",
+  "category": "health",
+  "language": "en",
+  "summary": "Explore the biology and theories behind yawning, a universal vertebrate reflex that stretches the airway and is controlled by complex neurotransmitters.",
+  "evidence": "supported",
+  "evidenceNote": "While the physical mechanism of yawning (muscle stretching and airway dilation) is well-documented, its exact primary physiological function remains debated among scientists, with competing hypotheses like brain cooling and group alertness.",
+  "scenes": [
+    {
+      "role": "hook",
+      "text": "Almost all vertebrate animals yawn. But why do we actually do it?",
+      "duration": 5,
+      "template": "kinetic",
+      "emphasis": [
+        "Almost all vertebrate animals yawn"
+      ]
+    },
+    {
+      "role": "context",
+      "text": "A yawn is a reflex featuring a long inhalation, muscle stretching, and a rapid exhale.",
+      "duration": 5,
+      "template": "illustration",
+      "visual": "brain",
+      "emphasis": [
+        "long inhalation",
+        "muscle stretching"
+      ]
+    },
+    {
+      "role": "explanation",
+      "text": "During a yawn, muscles around the airway fully stretch, causing the throat and lungs to dilate.",
+      "duration": 6,
+      "template": "illustration",
+      "visual": "pump",
+      "emphasis": [
+        "dilate"
+      ]
+    },
+    {
+      "role": "insight",
+      "text": "One prominent theory suggests yawning helps keep the brain cool within a narrow temperature range.",
+      "duration": 6,
+      "template": "illustration",
+      "visual": "lightbulb",
+      "emphasis": [
+        "keep the brain cool"
+      ]
+    },
+    {
+      "role": "fact",
+      "text": "Yawning is also controlled by various neurotransmitters like dopamine and oxytocin in the brain.",
+      "duration": 6,
+      "template": "illustration",
+      "visual": "neurons",
+      "emphasis": [
+        "neurotransmitters"
+      ]
+    },
+    {
+      "role": "takeaway",
+      "text": "Though its primary purpose is still debated, yawning remains one of nature's most universal reflexes.",
+      "duration": 6,
+      "template": "kinetic",
+      "emphasis": [
+        "universal reflexes"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Yawn",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Yawn",
+      "year": 2020
+    },
+    {
+      "title": "The neuropharmacology of yawning",
+      "publisher": "European journal of pharmacology",
+      "url": "https://doi.org/10.1016/s0014-2999(97)01538-0",
+      "year": 1998
+    }
+  ],
+  "tags": [
+    "yawning",
+    "health",
+    "science",
+    "reflex"
+  ]
+}

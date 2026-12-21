@@ -1,0 +1,100 @@
+{
+  "origin": "generated",
+  "id": "circadian-rhythm-internal-clock",
+  "title": "Your Body's Secret 24-Hour Clock",
+  "category": "health",
+  "language": "en",
+  "summary": "Discover how circadian rhythms regulate biological processes across roughly 24 hours, from plants to humans, and why matching your internal clock matters.",
+  "evidence": "established",
+  "evidenceNote": "While the core 24-hour endogenous oscillations and environmental entrainment are well-established across kingdoms of life, the exact fitness benefits and genetic interactions continue to be actively studied.",
+  "scenes": [
+    {
+      "role": "hook",
+      "text": "What tells your body when to sleep, wake, and reset every single day?",
+      "duration": 5,
+      "emphasis": [
+        "sleep, wake, and reset"
+      ],
+      "template": "kinetic"
+    },
+    {
+      "role": "context",
+      "text": "A circadian rhythm is a natural oscillation that repeats roughly every 24 hours inside living organisms.",
+      "duration": 5,
+      "emphasis": [
+        "roughly every 24 hours"
+      ],
+      "template": "illustration",
+      "visual": "sun"
+    },
+    {
+      "role": "example",
+      "text": "Even in constant darkness, plants like Mimosa pudica keep opening and closing their leaves on a daily cycle.",
+      "duration": 6,
+      "emphasis": [
+        "constant darkness"
+      ],
+      "template": "illustration",
+      "visual": "calendar"
+    },
+    {
+      "role": "explanation",
+      "text": "These endogenous rhythms are adjusted to the local environment by external cues called zeitgebers like light and temperature.",
+      "duration": 7,
+      "emphasis": [
+        "zeitgebers",
+        "light and temperature"
+      ],
+      "template": "breakdown",
+      "items": [
+        {
+          "title": "Endogenous",
+          "detail": "Processes originate from within the organism"
+        },
+        {
+          "title": "Zeitgebers",
+          "detail": "External time-givers like light and temperature"
+        }
+      ]
+    },
+    {
+      "role": "insight",
+      "text": "Disrupting these natural rhythms through shift work or jet lag can precipitate or exacerbate affective symptoms.",
+      "duration": 6,
+      "emphasis": [
+        "shift work or jet lag"
+      ],
+      "template": "illustration",
+      "visual": "clock"
+    },
+    {
+      "role": "takeaway",
+      "text": "Your biological clock coordinates internal processes to match the predictable rhythms of our solar day.",
+      "duration": 5,
+      "emphasis": [
+        "predictable rhythms"
+      ],
+      "template": "kinetic"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Circadian rhythm",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Circadian_rhythm",
+      "year": 2024
+    },
+    {
+      "title": "Circadian rhythm disruption and mental health",
+      "publisher": "Translational psychiatry",
+      "url": "https://doi.org/10.1038/s41398-020-0694-0",
+      "year": 2020
+    }
+  ],
+  "tags": [
+    "health",
+    "biology",
+    "sleep",
+    "circadian"
+  ]
+}
