@@ -1,0 +1,95 @@
+{
+  "origin": "generated",
+  "id": "the-mystery-of-yawning",
+  "title": "Why Do We Yawn? The Science and Theories",
+  "category": "health",
+  "language": "en",
+  "summary": "Explore what science knows—and doesn't know—about yawning, a universal reflex shared by almost all vertebrates.",
+  "evidence": "supported",
+  "evidenceNote": "While several theories exist—such as brain thermoregulation or group alertness signaling—there is little agreement on a single primary function.",
+  "scenes": [
+    {
+      "role": "hook",
+      "text": "Almost all vertebrate animals experience yawning, but why do we do it?",
+      "duration": 5,
+      "emphasis": [
+        "Almost all vertebrate animals",
+        "why do we do it?"
+      ],
+      "template": "kinetic"
+    },
+    {
+      "role": "context",
+      "text": "A yawn is a reflex with a long inspiratory phase, muscle stretching, and rapid relaxation.",
+      "duration": 6,
+      "emphasis": [
+        "reflex",
+        "muscle stretching"
+      ],
+      "template": "illustration",
+      "visual": "pump"
+    },
+    {
+      "role": "explanation",
+      "text": "Popular belief links yawning to oxygen levels, but studies show providing more oxygen doesn't stop it.",
+      "duration": 7,
+      "emphasis": [
+        "oxygen levels",
+        "doesn't stop it"
+      ],
+      "template": "comparison",
+      "left": {
+        "label": "Popular belief",
+        "text": "Yawning is caused by a need for oxygen."
+      },
+      "right": {
+        "label": "Evidence",
+        "text": "Extra oxygen does not reduce yawning frequency."
+      }
+    },
+    {
+      "role": "insight",
+      "text": "Researchers propose yawning may help keep the brain cool within a narrow temperature range.",
+      "duration": 6,
+      "emphasis": [
+        "keep the brain cool"
+      ],
+      "template": "illustration",
+      "visual": "brain"
+    },
+    {
+      "role": "fact",
+      "text": "Scholars have proposed over 20 different reasons for why we yawn.",
+      "duration": 6,
+      "emphasis": [
+        "Over 20 psychological and physiological reasons"
+      ],
+      "template": "stat",
+      "value": 20,
+      "suffix": "+"
+    },
+    {
+      "role": "takeaway",
+      "text": "Despite widespread theories, the exact physiological function of yawning remains largely unknown.",
+      "duration": 6,
+      "emphasis": [
+        "largely unknown"
+      ],
+      "template": "kinetic"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Yawn",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Yawn",
+      "year": 2024
+    }
+  ],
+  "tags": [
+    "health",
+    "science",
+    "biology",
+    "reflex"
+  ]
+}
