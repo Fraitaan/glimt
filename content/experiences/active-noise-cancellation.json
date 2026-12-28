@@ -1,0 +1,99 @@
+{
+  "origin": "generated",
+  "id": "active-noise-cancellation",
+  "title": "How Active Noise Cancellation Actually Works",
+  "category": "science",
+  "language": "en",
+  "summary": "Active noise cancellation uses microphones and inverted sound waves to electronically cancel out unwanted background noise.",
+  "evidence": "established",
+  "evidenceNote": "The physical principles of wave interference and active noise control are well-established science.",
+  "scenes": [
+    {
+      "role": "hook",
+      "text": "How do headphones make loud airplane engines virtually disappear?",
+      "duration": 5,
+      "emphasis": [
+        "virtually disappear"
+      ],
+      "template": "kinetic"
+    },
+    {
+      "role": "context",
+      "text": "Sound travels as a pressure wave made of alternating compressions and rarefactions.",
+      "duration": 5,
+      "emphasis": [
+        "pressure wave"
+      ],
+      "template": "illustration",
+      "visual": "waterbear"
+    },
+    {
+      "role": "explanation",
+      "text": "Headphones use built-in microphones to capture ambient noise and analyze its waveform.",
+      "duration": 5,
+      "emphasis": [
+        "microphones"
+      ],
+      "template": "breakdown",
+      "items": [
+        {
+          "title": "Capture",
+          "detail": "Microphones measure incoming environmental noise."
+        },
+        {
+          "title": "Analyze",
+          "detail": "Digital signal processing calculates the inverse wave."
+        }
+      ]
+    },
+    {
+      "role": "example",
+      "text": "The speaker emits an inverted sound wave with the same amplitude but in antiphase.",
+      "duration": 5,
+      "emphasis": [
+        "inverted sound wave"
+      ],
+      "template": "illustration",
+      "visual": "chip"
+    },
+    {
+      "role": "insight",
+      "text": "When the original wave and the inverted wave combine, they undergo destructive interference.",
+      "duration": 5,
+      "emphasis": [
+        "destructive interference"
+      ],
+      "template": "reveal",
+      "reveal": "The waves effectively cancel each other out."
+    },
+    {
+      "role": "takeaway",
+      "text": "Active noise control uses opposing sound waves to electronically reduce unwanted background noise.",
+      "duration": 5,
+      "emphasis": [
+        "opposing sound waves"
+      ],
+      "template": "kinetic"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Active noise control",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Active_noise_control",
+      "year": 2024
+    },
+    {
+      "title": "Noise-cancelling headphones",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Noise-cancelling_headphones",
+      "year": 2024
+    }
+  ],
+  "tags": [
+    "physics",
+    "sound",
+    "technology",
+    "headphones"
+  ]
+}

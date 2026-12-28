@@ -1,0 +1,101 @@
+{
+  "origin": "generated",
+  "id": "circadian-rhythm-basics",
+  "title": "The 24-Hour Internal Clock Inside You",
+  "category": "health",
+  "language": "en",
+  "summary": "Discover how endogenous circadian rhythms coordinate your biology every 24 hours, and why a late sleep schedule isn't automatically a disorder.",
+  "evidence": "established",
+  "evidenceNote": "While master clock genes and the suprachiasmatic nucleus are well-established, animal knockout studies show biological redundancy (e.g., deleting clock doesn't always stop rhythms).",
+  "scenes": [
+    {
+      "role": "hook",
+      "text": "What ticks inside your body every 24 hours without a single watch?",
+      "duration": 4,
+      "emphasis": [
+        "24 hours"
+      ],
+      "template": "kinetic"
+    },
+    {
+      "role": "context",
+      "text": "Your circadian rhythm is a natural, internal oscillation repeating roughly every day.",
+      "duration": 5,
+      "emphasis": [
+        "natural, internal oscillation",
+        "roughly every day"
+      ],
+      "template": "illustration",
+      "visual": "sun"
+    },
+    {
+      "role": "explanation",
+      "text": "This time-keeping mechanism is centralized in the suprachiasmatic nucleus of the brain.",
+      "duration": 5,
+      "emphasis": [
+        "suprachiasmatic nucleus"
+      ],
+      "template": "breakdown",
+      "items": [
+        {
+          "title": "Master Clock",
+          "detail": "Located in the hypothalamus"
+        },
+        {
+          "title": "Signals",
+          "detail": "Sent to peripheral clocks like the liver"
+        }
+      ]
+    },
+    {
+      "role": "example",
+      "text": "Is staying up late a circadian rhythm sleep disorder?",
+      "duration": 4,
+      "emphasis": [
+        "sleep disorder"
+      ],
+      "template": "question",
+      "answer": "No. Having a preference for early or late times is just normal chronotype variation, not a disorder."
+    },
+    {
+      "role": "insight",
+      "text": "External cues like light reset your internal clock daily, keeping your biology aligned.",
+      "duration": 5,
+      "emphasis": [
+        "External cues like light"
+      ],
+      "template": "reveal",
+      "reveal": "Without external cues, humans still maintain a roughly 24-hour cycle.",
+      "visual": "eye"
+    },
+    {
+      "role": "takeaway",
+      "text": "Your internal circadian rhythm coordinates sleep, hormones, and temperature to match the solar day.",
+      "duration": 5,
+      "emphasis": [
+        "solarday"
+      ],
+      "template": "kinetic"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Circadian rhythm",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Circadian_rhythm",
+      "year": 2020
+    },
+    {
+      "title": "Circadian rhythm sleep disorder",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Circadian_rhythm_sleep_disorder",
+      "year": 2020
+    }
+  ],
+  "tags": [
+    "circadian",
+    "sleep",
+    "health",
+    "biology"
+  ]
+}
